@@ -16,3 +16,13 @@ public void function a(){
 int a=10;
 }
 ```
+
+
+```php
+
+public function b(){
+
+$ia=10;
+var_dump($ia);
+}
+```
